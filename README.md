@@ -29,7 +29,7 @@ to **NSData**.
 
 ## Add
 
-Use [mulle-sde](//github.com/mulle-sde) to add MulleBase64 to your project:
+Use [mulle-sde](https://mulle-sde.github.io/) to add MulleBase64 to your project:
 
 ``` sh
 mulle-sde add github:MulleWeb/MulleBase64
@@ -39,7 +39,7 @@ mulle-sde add github:MulleWeb/MulleBase64
 
 ### Install with mulle-sde
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install MulleBase64 and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install MulleBase64 and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \
