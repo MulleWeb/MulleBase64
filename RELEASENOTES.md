@@ -4,6 +4,7 @@
 
 
 
+
 * Raise the MulleFoundationBase dependency requirement to `0.31.0 <= v < 0.32.0`
 * Document the required version range in the API docs
 
